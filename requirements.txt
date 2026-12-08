@@ -1,0 +1,9 @@
+spacy
+rank_bm25
+sentence-transformers 
+qdrant-client 
+fastapi 
+uvicorn 
+google-genai 
+rouge-score
+pypdf

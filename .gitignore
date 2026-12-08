@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Secrets
+.env
+
+# Local Databases, Logs & Personal Documents
+data/raw/*
+data/processed/*
+data/qdrant_db/*
+data/debug/*
+data/index_state.json
+data/app_settings.json
+*.sqlite
+*.sqlite3
+*.lock
+
+# Keep empty data directory structure on GitHub
+!data/.gitkeep
+
+# PyInstaller / Build Artifacts
+build/
+dist/
+*.spec
+.vscode/
+
+data/conversations/*
